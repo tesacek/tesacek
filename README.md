@@ -10,7 +10,7 @@ Stavím vlastní produkty a dotahuju je až do provozu.
 
 **[Wobbloop](https://wobbloop.com)** · oblečení vytvořené ve spolupráci se základní školou.
 
-**[WEARNOTHING](https://wearnothing.co)** · vlastní oblečková značka. Identita, web a dropy.
+**[WEARNOTHING](https://wearnothing.co)** · vlastní značka oblečení. Identita, web a dropy.
 
 ## Kontakt
 
